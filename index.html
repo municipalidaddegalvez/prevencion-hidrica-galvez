@@ -263,6 +263,13 @@ html.dengue-phase{scroll-padding-top:90px}
 .emergency-first .primary-433000{font-size:clamp(48px,6.1vw,88px);letter-spacing:-.055em;white-space:nowrap}
 @media(max-width:960px){.emergency-first .primary-433000{font-size:clamp(48px,11vw,88px)}}
 @media(max-width:620px){.emergency-first .primary-433000{font-size:clamp(45px,14vw,75px)}}
+
+/* Equal visual priority for both Bomberos contact numbers. */
+.equal-emergency-numbers{container-type:inline-size;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:clamp(6px,1.1vw,16px);row-gap:6px;margin:9px 0 12px}
+.equal-emergency-numbers .priority-phone{display:inline-block;color:inherit;font-size:clamp(30px,5vw,88px);font-size:clamp(30px,14.6cqw,88px);font-weight:950;line-height:1.1;letter-spacing:-.055em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.equal-emergency-numbers .priority-or{font-size:clamp(12px,3.5cqw,18px);font-weight:850;white-space:nowrap}
+.equal-emergency-numbers .priority-phone:hover,.equal-emergency-numbers .priority-phone:focus-visible{text-decoration:underline;text-underline-offset:5px}
+.glass-phone-links{flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -301,7 +308,7 @@ html.dengue-phase{scroll-padding-top:90px}
 <div aria-label="Canal central de recepción de emergencias" class="emergency-strip" id="canal-central" role="region">
 <div class="strip-inner">
 <div class="strip-label"><span class="strip-eyebrow">GÁLVEZ · ANTE UNA EMERGENCIA</span><strong>ANTE UN EVENTO CLIMÁTICO EXTRAORDINARIO, LLAMÁ AL</strong><span class="strip-service">Bomberos Voluntarios de Gálvez</span></div>
-<div aria-label="Números de Bomberos" class="strip-contacts"><a aria-label="Llamar a Bomberos al 100" class="strip-number" href="tel:100"><svg aria-hidden="true" class="svg sm"><use href="#i-phone"></use></svg>100</a><span class="strip-slash">o al</span><a aria-label="Llamar a Bomberos al 03404 433000" class="strip-number" href="tel:+543404433000">433000</a></div>
+<div aria-label="Números de Bomberos" class="strip-contacts"><a aria-label="Llamar a Bomberos al 100" class="strip-number" href="tel:100"><svg aria-hidden="true" class="svg sm"><use href="#i-phone"></use></svg>100</a><span class="strip-slash">o al</span><a aria-label="Llamar a Bomberos al 03404 433000" class="strip-number" href="tel:+543404433000"><svg aria-hidden="true" class="svg sm"><use href="#i-phone"></use></svg>433000</a></div>
 <span class="strip-helper">Indicá la ubicación y qué ocurrió</span>
 </div>
 </div>
@@ -314,7 +321,7 @@ html.dengue-phase{scroll-padding-top:90px}
 <div class="prototype-line"><span><strong>INFORMACIÓN PREVENTIVA</strong> · Consultá las alertas vigentes en las fuentes oficiales.</span><a href="#alertas-provincia">Consultar alertas</a></div>
 <section aria-label="Contactos prioritarios y teléfonos útiles" class="opening-contacts" id="inicio"><aside aria-labelledby="emergencias-h" class="emergency-panel emergency-first" id="emergencias">
 <div class="emergency-title"><span class="head-icon"><svg class="svg lg"><use href="#i-phone"></use></svg></span><div><h2 id="emergencias-h">Contactos de emergencia</h2><p>Ante un riesgo, comunicá lo que ocurre.</p></div></div>
-<div class="emergency-mainbox"><span class="emergency-tag">ANTE UN EVENTO CLIMÁTICO EXTRAORDINARIO, LLAMÁ AL <a class="inline-emergency-number" aria-label="Llamar a Bomberos al 100" href="tel:100">100</a> o al</span><div class="priority-numbers"><a aria-label="Llamar a Bomberos al 03404 433000" class="priority-100 primary-433000" href="tel:+543404433000">433000</a></div><strong class="emergency-mainname">BOMBEROS VOLUNTARIOS DE GÁLVEZ</strong></div>
+<div class="emergency-mainbox"><span class="emergency-tag">ANTE UN EVENTO CLIMÁTICO EXTRAORDINARIO, LLAMÁ AL</span><div class="priority-numbers equal-emergency-numbers"><a aria-label="Llamar a Bomberos al 100" class="priority-phone" href="tel:100">100</a><span class="priority-or">o al</span><a aria-label="Llamar a Bomberos al 03404 433000" class="priority-phone" href="tel:+543404433000">433000</a></div><strong class="emergency-mainname">BOMBEROS VOLUNTARIOS DE GÁLVEZ</strong></div>
 <div class="emergency-other"><a href="tel:911"><strong>911</strong><span>Policía · Emergencias</span></a><a href="tel:107"><strong>107</strong><span>Emergencias médicas</span></a></div>
 <div class="emergency-foot"><b>Al llamar:</b> indicá la ubicación exacta, qué ocurrió y si hay personas en peligro. No te expongas para sacar fotos.</div>
 </aside><section aria-labelledby="servicios-title" class="services-compact" id="servicios">
@@ -339,7 +346,7 @@ html.dengue-phase{scroll-padding-top:90px}
 <div class="hero-actions"><a class="btn btn-gradient" href="#guia">Qué hacer ante una tormenta <svg class="svg sm"><use href="#i-arrow"></use></svg></a><a class="btn btn-ghost" href="#emergencias">Contactos de emergencia</a></div>
 <div class="hero-foot"><svg class="svg sm"><use href="#i-info"></use></svg> Vista aérea de Gálvez · Archivo POT Gálvez 2040 (Cuaderno 3)</div>
 </div>
-<div aria-label="Principios de prevención" class="hero-glass"><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-cloud"></use></svg></span> Información clara</div><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-check"></use></svg></span> Prevención compartida</div><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-users"></use></svg></span> Una ciudad preparada</div><div class="glass-emergency"><strong>¿Tenés que informar una emergencia?</strong><div class="glass-phone-links"><a href="tel:100"><svg class="svg sm"><use href="#i-phone"></use></svg> 100</a><span aria-hidden="true">/</span><a href="tel:+543404433000">433000</a></div><small>Bomberos Voluntarios de Gálvez</small></div></div>
+<div aria-label="Principios de prevención" class="hero-glass"><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-cloud"></use></svg></span> Información clara</div><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-check"></use></svg></span> Prevención compartida</div><div class="glass-item"><span class="hero-icon"><svg class="svg md"><use href="#i-users"></use></svg></span> Una ciudad preparada</div><div class="glass-emergency"><strong>¿Tenés que informar una emergencia?</strong><div class="glass-phone-links"><a href="tel:100"><svg class="svg sm"><use href="#i-phone"></use></svg> 100</a><span aria-hidden="true">/</span><a href="tel:+543404433000"><svg aria-hidden="true" class="svg sm"><use href="#i-phone"></use></svg>433000</a></div><small>Bomberos Voluntarios de Gálvez</small></div></div>
 </div>
 </header>
 <section aria-labelledby="alertas-title" class="section" id="alertas"><div class="glass-panel">
